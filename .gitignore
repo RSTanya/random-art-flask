@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+
+
+# Virtual environment
+venv/
+.env
+*.env
+
+# Flask
+instance/
+
+# PyCharm
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
